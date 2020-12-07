@@ -39,11 +39,10 @@ _Система должна иметь следующие функции:_
 h2. Требования к реализации
 
 _Используемые технологии:_
-* Java SE 8
-* Пользовательский интерфейс на Vaadin 7 ("vaadin.com":https://vaadin.com)
-* Доступ к данным через JDBC или JPA
-* Не используйте JPAContainer из Vaadin. Ваш код доступа к данным должен быть абстрагирован от UI.
-* Сервер баз данных: HSQLDB в in-process режиме ("hsqldb.org":http://hsqldb.org/doc/2.0/guide/running-chapt.html#rgc_inprocess )
+* Java SE 8+
+* Пользовательский интерфейс на Vaadin 14 ("vaadin.com":https://vaadin.com)
+* Доступ к данным через JDBC
+* Сервер баз данных: HSQLDB в in-process режиме 
 
 _Требования к пользовательскому интерфейсу:_
 
